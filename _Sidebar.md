@@ -1,6 +1,8 @@
 (Unfinished. Current Documentation lives @ [ai.vis-foundation.com/docs](ai.vis-foundation.com/docs))
 
-### [Getting Started](url.com)
+## [Home](https://github.com/Official-VisAI/v1-documentation/wiki)
+
+## [Getting Started](url.com)
 * [Framework Setup](url.com)
 * [Subsystem Creation](url.com)
 * [AI File Creation](url.com)
