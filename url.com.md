@@ -1,3 +1,5 @@
+![](https://ai.vis-foundation.com/wp-content/uploads/2020/11/Installing-the-Framework-1024x151.png)
+
 VisAI uses some built-in plugins that you’ll need to activate. They’re used to automate some processes for you and provide useful Editor Tools for your AI creation experience. 
 
 Let’s get started!
