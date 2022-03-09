@@ -16,4 +16,4 @@ These plugins are not required, but not enabling will cause Editor Tool compile 
 
 Now that you’ve enabled the plugins, restarted your editor, and imported VisAI, you can move onto creating your first Subsystem, then your first AI. 
 
-You can find a guide to creating your own subsystem here.
+You can find a guide to creating your own subsystem [here](https://github.com/Official-VisAI/v1-documentation/wiki/url.com).
