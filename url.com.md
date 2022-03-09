@@ -38,3 +38,11 @@ You can find the tool in the “Vis/AI/Base/Editor Tools” folder.
 Start by entering in your desired settings, then hit the “Accept” button. The tool will place your new files in the “Vis/AI/SubsystemNameHere” folder. 
 
 If you want more than one custom subsystem, you’ll need to run the Python Function “**restore_visai_template()**“.
+
+![](https://ai.vis-foundation.com/wp-content/uploads/2020/11/Python-Restore.png)
+
+* Select “Window/Developer Tools/Output Log”
+* Change the selection to Python
+* Enter and run the function “**restore_visai_template()**“
+
+If you get an error, remove the old template assets in “Vis/AI/Base/Template” by right clicking and selecting “Delete”, then retry the steps above.
