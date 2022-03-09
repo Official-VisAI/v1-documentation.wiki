@@ -19,3 +19,13 @@ These plugins are not required, but not enabling will cause Editor Tool compile 
 Now that you’ve enabled the plugins, restarted your editor, and imported VisAI, you can move onto creating your first Subsystem, then your first AI. 
 
 You can find a guide to creating your own subsystem [here](https://github.com/Official-VisAI/v1-documentation/wiki/url.com).
+
+
+
+![](https://ai.vis-foundation.com/wp-content/uploads/2020/11/Creating-a-Subsystem-1024x151.png)
+
+As of VisAI 1.3, you’ll have access to the Subsystem Creator tool. This tool will automatically setup all the files you’ll need to get started with your own subsystem. If you’re planning on using one of the existing AI Subsystems, you can skip this step.
+
+You can find the tool in the “Vis/AI/Base/Editor Tools” folder.
+
+**Open the tool by right clicking it, and selecting “Run Editor Utility Widget” **
