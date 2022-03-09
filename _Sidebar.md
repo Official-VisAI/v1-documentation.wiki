@@ -51,5 +51,10 @@
 * [Framework Highlights](url)
 * [Community](url)
 
+### Get Support
+
+* [Discord](https://discord.gg/DsTMP4CHJF)
+* [Email](mailto:UnrealMarketplace@VisualisticStudios.com)
+
 
 ***
