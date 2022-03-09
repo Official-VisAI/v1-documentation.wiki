@@ -22,3 +22,20 @@ If you want more than one custom subsystem, you’ll need to run the Python Func
 * Enter and run the function “**restore_visai_template()**“
 
 If you get an error, remove the old template assets in “Vis/AI/Base/Template” by right clicking and selecting “Delete”, then retry the steps above.
+
+When you’ve done this, close and re-open the subsystem creator to use the tool again.
+
+
+<img src="https://github.com/Official-VisAI/v1-documentation/blob/main/en/src/Images/General/An%20Overview.png" width=850></img>
+
+With your new Subsystem, you’ll have access to all the features of VisAI, as well as the ability to freely modify the framework. 
+
+Take a moment to overview some of the classes you’ll find in your subsystem: 
+
+*img here*
+
+![](https://camo.githubusercontent.com/3e8f8300f52d3685ebcf523d5dced0305ec511233f294540f14bf248fc56090b/68747470733a2f2f61692e7669732d666f756e646174696f6e2e636f6d2f77702d636f6e74656e742f75706c6f6164732f323032302f31312f696d6167652d31303234783337392e706e67)
+
+Don’t worry too much about taking in all the information provided. After building your first AI with the framework you’ll start to get an understanding of how you can leverage it in your favor. It’s encouraged to continously look back through the examples as well, as they’ll provide insight on how to build more advanced AI with the framework. 
+
+Now that you’ve set up your subsystem, [let’s create the files for your next AI!](https://github.com/Official-VisAI/v1-documentation/wiki/En:AI-File-Creation)
