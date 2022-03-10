@@ -2,7 +2,6 @@
 ***
 
 ### [Home](https://github.com/Official-VisAI/v1-documentation/wiki/)
-* [en](https://github.com/Official-VisAI/v1-documentation/wiki/En:Home)
 
 ### [Getting Started](https://github.com/Official-VisAI/v1-documentation/wiki/Portal:Getting-Started)
 
@@ -59,5 +58,8 @@
 * [Discord](https://discord.gg/DsTMP4CHJF)
 * [Email](mailto:UnrealMarketplace@VisualisticStudios.com)
 
+
+### Languages
+* [en](https://github.com/Official-VisAI/v1-documentation/wiki/En:Home)
 
 ***
