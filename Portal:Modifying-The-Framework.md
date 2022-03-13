@@ -29,7 +29,7 @@ Once you’ve got a child class, you’ll need to locate the **Setting**, **Func
 
 That’s all for modifying the framework! If you want to learn a little more about what’s available to you, check out the AI Systems and Framework Class Hierarchy pages to get on the right track. Remember to send a message in the discord if you’re having any troubles 🙂
 
-**### Articles**
+### **Articles**
 * Overview
 * Core Files
 * Settings
