@@ -46,3 +46,6 @@ We’ve been steadily adding more debugging tools as VisAI has evolved. For now,
   * Not having an “Idle” action (behaviour tree really needs at least one action otherwise it gets stuck)
   * Decisions are giving incorrect inputs, resulting in a bad B/G/P structure being chosen. An example would be the behaviour being something like “cook” but the decision has selected a goal from a behaviour “woodcutter”. Meaning the cook has a Behaviour of “Cook” but a goal of “Mine rocks” or something else that’s undesired and unreachable. 
   * Behaviour structure mishap leading to similar outcomes as the above. This just means that you could have accidentally setup your behaviour incorrectly. Going from the last example, maybe the “woodcutter’s” goals are assigned to the cook, or the decorator values weren’t changed when copy pasting them. 
+
+* For now, VisAI uses Behaviour Trees. You can see the current Behaviour/Goal/Plan during live play (PIE) there as shown below:
+![](https://github.com/Official-VisAI/v1-documentation/blob/main/en/src/Images/Getting%20Started/LiveDebugging-VisAI.png)
