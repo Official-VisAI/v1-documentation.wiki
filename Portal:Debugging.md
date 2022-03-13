@@ -48,4 +48,5 @@ We’ve been steadily adding more debugging tools as VisAI has evolved. For now,
   * Behaviour structure mishap leading to similar outcomes as the above. This just means that you could have accidentally setup your behaviour incorrectly. Going from the last example, maybe the “woodcutter’s” goals are assigned to the cook, or the decorator values weren’t changed when copy pasting them. 
 
 * For now, VisAI uses Behaviour Trees. You can see the current Behaviour/Goal/Plan during live play (PIE) there as shown below:
+
 ![](https://github.com/Official-VisAI/v1-documentation/blob/main/en/src/Images/Getting%20Started/LiveDebugging-VisAI.png)
