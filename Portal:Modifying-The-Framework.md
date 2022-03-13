@@ -15,7 +15,7 @@ Each VisAI Subsystem comes with a child of these files core files, ready for mod
 
 Settings are designed to give you control over how the framework functions. You’ll find settings in most blueprints that contain functionality. Most of the settings that affect your AI are within the common files listed above. 
 
-**## [Settings Image File Missing]**
+## **[Settings Image File Missing]**
 
 Above you’ll see some of the System Settings held within the AI Controller. There are many settings and there location varies depending on the system location 
 
