@@ -53,11 +53,15 @@
 * [Framework Highlights](https://github.com/Official-VisAI/v1-documentation/wiki/Portal:Framework-Highlights)
 * [Community](https://github.com/Official-VisAI/v1-documentation/wiki/Portal:Community)
 
-### Get Support
+### [Get Support](https://github.com/Official-VisAI/portal/wiki/Support)
 
-* [Discord](https://discord.gg/DsTMP4CHJF)
-* [Email](mailto:UnrealMarketplace@VisualisticStudios.com)
-
+- [Twitter](https://www.twitter.com/VisStudios)
+- [Facebook](https://www.facebook.com/VisAI.OfficialI)
+- [Telegram](https://t.me/VisFoundation_bot)
+- [Email](mailto:support@visfoundation.net)
+- Matrix (Coming Soon)
+- IRC (Coming Soon)
+- Discord (Coming Soon)
 
 ### Languages
 * [en](https://github.com/Official-VisAI/v1-documentation/wiki/En:Home)
