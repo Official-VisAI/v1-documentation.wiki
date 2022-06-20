@@ -14,7 +14,7 @@ If you're ready, let's get started!
 ---
 
 2. **Familiarize yourself with Style Guide** (10-20 mins) 
-> If you're working on documentation, look over the [Style Guide](https://github.com/Official-VisAI/v1-documentation/wiki/Portal:StyleGuide)
+> If you're working on documentation, look over the [Style Guide](https://github.com/Official-VisAI/v1-documentation/wiki/Portal:Style-Guide)
 
 ---
 
