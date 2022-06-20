@@ -1,0 +1,1 @@
+https://github.com/Official-VisAI/v1-documentation/wiki/en:Style-Guide
