@@ -1,4 +1,4 @@
-# Overview
+
 Hello! This is the FAQ for VisAI version 1.x. If you think of something that could be added here, [reach out to us](https://github.com/Official-VisAI/portal/wiki/en:Community)!
 
 # Common Issues
