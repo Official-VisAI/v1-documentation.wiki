@@ -59,3 +59,4 @@ Originally hosted on our website, we've moved to GitHub to allow for easier comm
 
 * [Discord](https://discord.gg/DsTMP4CHJF)
 * [Email](mailto:UnrealMarketplace@VisualisticStudios.com)
+* [FAQ](https://github.com/Official-VisAI/v1-documentation/wiki/en:FAQ)
